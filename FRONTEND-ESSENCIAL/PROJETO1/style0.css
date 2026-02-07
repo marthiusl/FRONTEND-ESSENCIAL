@@ -1,0 +1,66 @@
+.header-principal {
+    background: linear-gradient(135deg, rgba(42, 123, 155,1)0%, rgba(237, 
+    221, 83,1)100%);
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;  
+    
+}
+nav{
+    margin: 30px;
+    
+}
+
+.margem{
+    margin: 60px;
+
+}
+
+.descricao{
+    
+}
+
+.texto {
+    background: rgb(255, 255, 255);
+    
+}
+
+.card {
+    background:linear-gradient(135deg, rgba(42, 123, 155,1)0%, rgba(237, 
+    221, 83,1)100%);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    
+}
+
+img{
+    border-radius: 30px;
+    text-align: center;
+
+}
+
+@media (min-width: 1100px ){
+    .header-principal .card-imagem {
+    margin-left: 50vh ;        
+    }
+}
+.botao{
+    all: unset;
+    background: linear-gradient(135deg, rgba(42, 123, 155,1)0%, rgba(237, 
+    221, 83,1)100%);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    
+}
+.botao:hover {
+    background-color: #ff5252;
+    transform: scale(1.05);
+}
